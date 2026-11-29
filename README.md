@@ -1,1 +1,1 @@
-# ARMENTA-RODRIGUEZ-Analisis-de-Algoritmos-Programaci-n-Din-mica-y-An-lisis-Comparativo-vs-Voraz.ipynb
+# ARMENTA-RODRIGUEZ-Analisis-de-Algoritmos-Programacion-Dinamica-y-Analisis-Comparativo-vs-Voraz.ipynb
